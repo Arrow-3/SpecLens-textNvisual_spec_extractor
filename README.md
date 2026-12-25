@@ -104,7 +104,69 @@ Every stage emits a validated Pydantic DTO. Schemas are versioned per family; a 
 Total working set fits on a single 8 GB consumer GPU with model swapping; a 12 GB card runs without swap.
 
 ---
+## Results
 
+Measured on 47 hand-verified fields across 5 SICK datasheets covering all 5 implemented families (LiDAR, encoder, flow, photoelectric, time-of-flight).
+
+**Overall: precision 0.91 · recall 0.91 · F1 0.91** (critic loop enabled)
+
+| Datasheet | Family | Precision | Recall | F1 | Correct | Wrong | Missed |
+|---|---|---|---|---|---|---|---|
+| DT80-311111 | time_of_flight | 0.75 | 0.86 | 0.80 | 6 | 2 | 1 |
+| ENM35-0KF0A024A | encoder | 1.00 | 0.88 | 0.93 | 7 | 0 | 1 |
+| FTMG-ESD08AXX | flow | 0.89 | 0.89 | 0.89 | 8 | 1 | 1 |
+| PICS150-01000 Core-1 | lidar | 1.00 | 1.00 | 1.00 | 10 | 0 | 0 |
+| WTM16F-24161120A00 | photoelectric | 0.89 | 0.89 | 0.89 | 8 | 1 | 1 |
+| **Overall** | — | **0.91** | **0.91** | **0.91** | **39** | **4** | **4** |
+
+Classification: 5/5 families correctly assigned.
+
+Reproducible via:
+
+```bash
+uv run python scripts/phase2b_2c_extract_all.py
+uv run python scripts/phase5_evaluate.py
+```
+
+Each run writes a per-document JSON to `data/extractions/<run_id>/` and an evaluation report to `data/eval/<run_id>/report.json`.
+
+## Lessons learned
+
+The journey from the first measurable baseline to the current numbers taught more about the stack than any individual phase did. The headline:
+
+| Stage | P | R | F1 | What changed |
+|---|---|---|---|---|
+| Phase 2b baseline | 0.14 | 0.03 | 0.05 | First end-to-end run on garbage chunks |
+| Phase 2c (classifier + prompt) | 0.25 | 0.08 | 0.12 | Page-1 classifier, stricter null rule |
+| After `ingest.py` fix | 0.75 | 0.92 | 0.83 | Replaced `SimpleDirectoryReader` with direct PyMuPDF text extraction |
+| After matcher fix | 0.89 | 0.93 | 0.91 | Lenient evaluator matching (number commas, parenthesised qualifiers, token-set equality) |
+| **After critic loop** | **0.91** | **0.91** | **0.91** | Second LLM reviews failed verifications, overrules unsupported hallucinations |
+
+**The biggest lesson was the ingestion bug.** Four rounds of LLM and retrieval tuning moved the needle by 11 points. Changing one line in `ingest.py` — bypassing LlamaIndex's default PDF reader to call PyMuPDF directly — moved the needle by 50 points. The LLM was always capable; the chunks were worthless until we fixed how they were extracted. When a pipeline underperforms, the fastest wins usually live in the stage before any ML touches the data.
+
+**The second lesson was about evaluator fairness.** The initial strict matcher treated `"9,000"` versus `"9000"` as a wrong answer, and `"M12 male connector, 4-pin"` versus `"Male connector M12, 4-pin"` as a mismatch even though they describe the same thing. Fixing the matcher comma-stripping on numbers, token-set equality for word-order-insensitive matching, parenthesised-qualifier handling — recovered real precision we'd been hiding from ourselves. The lesson: when evaluator disagreements and model errors are indistinguishable in the metric, you can't tell what to fix. Build a lenient but principled matcher before you build a critic loop.
+
+**The third lesson was the critic loop's trigger scope.** The critic fires only when deterministic verification fails. Most residual errors have verbatim citations from the *wrong row* of a specs table — those pass verification, so the critic never sees them. The critic moved the F1 needle by less than a point, trading one wrong answer for one honest null. For this corpus, a well-designed verifier plus a well-indexed retrieval pipeline captures the majority of the uplift; adding another LLM on top needs its trigger logic redesigned, not just its prompt.
+
+---
+
+## MCP integration
+
+SpecLens runs as a Model Context Protocol server, so any MCP client (Claude Desktop, Claude Code, Cursor, …) can call it as a tool. The whole extraction stack — retrieval, Llama inference, deterministic verification — runs on the host machine. The client sees only the user's natural-language question and the structured tool result; the datasheet content never leaves the local filesystem.
+
+The server exposes five tools: `list_datasheets` returns every PDF the agent can see with its `doc_id`, `classify_datasheet` runs the family classifier on a specific document, `extract_field_from_datasheet` extracts one free-form field by natural-language description (the ad-hoc path — works on fields that are not in any family YAML), `extract_all_fields` runs the structured extraction over every field declared by the classified family, and `compare_field_across_datasheets` extracts the same field from multiple documents side by side. Every tool result carries a verbatim citation and a deterministic verification flag.
+
+**Running the server with Claude Desktop.** Install `mcp[cli]<2` (`uv add "mcp[cli]<2"`), add a `speclens` entry to `claude_desktop_config.json` pointing `command: uv` at the repo with `scripts/mcp_run.py`, and fully restart Claude Desktop. The server's status appears under Settings → Extensions. From that point, any chat with Claude Desktop can ask natural-language questions about the indexed datasheets and the agent calls these tools autonomously.
+
+**Example transcript:**
+
+> **User:** Compare the operating temperature range of the ENM35 and the DT80.
+>
+> **Claude:** *(calls `compare_field_across_datasheets`)*
+> The ENM35 encoder operates from −40 °C to +118 °C, while the DT80 time-of-flight sensor operates from −10 °C to +50 °C. The ENM35 handles a much wider temperature range, which makes sense since it's a motor feedback system designed for installation near hot motors. Both values are verified against their datasheet citations.
+
+<!-- Insert screenshot: docs/mcp_demo.png — Claude Desktop screenshot of the above conversation, showing the tool-call dialog with "Allow" button, the response with the citation chips, and the sidebar showing speclens as an active extension. -->
+---
 ## Quickstart
 
 ### Prerequisites
