@@ -130,7 +130,7 @@ uv run python scripts/phase5_evaluate.py
 
 Each run writes a per-document JSON to `data/extractions/<run_id>/` and an evaluation report to `data/eval/<run_id>/report.json`.
 
-## Lessons learned
+## Learning Curve
 
 The journey from the first measurable baseline to the current numbers taught more about the stack than any individual phase did. The headline:
 
