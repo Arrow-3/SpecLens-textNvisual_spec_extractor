@@ -164,6 +164,15 @@ The server exposes five tools: `list_datasheets` returns every PDF the agent can
 >
 > **Claude:** *(calls `compare_field_across_datasheets`)*
 > The ENM35 encoder operates from −40 °C to +118 °C, while the DT80 time-of-flight sensor operates from −10 °C to +50 °C. The ENM35 handles a much wider temperature range, which makes sense since it's a motor feedback system designed for installation near hot motors. Both values are verified against their datasheet citations.
+>
+> ## 🎥 Demo
+
+**[View the Demo Video (`demo.mp4`)](Claude_MCP_Tool_Calling.mp4)** *(Click to open on GitHub or download)*
+
+This short clip demonstrates: a walkthrough of the MCP integration in action.
+* **Feature 1:** Brief description of what is shown.
+* **Feature 2:** Brief description of the end result.
+
 
 <!-- Insert screenshot: docs/mcp_demo.png — Claude Desktop screenshot of the above conversation, showing the tool-call dialog with "Allow" button, the response with the citation chips, and the sidebar showing speclens as an active extension. -->
 ---
