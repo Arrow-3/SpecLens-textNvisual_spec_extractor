@@ -1,0 +1,84 @@
+{
+  "run_id": "run_20261120T205900_d3b8",
+  "vendor": "sick",
+  "part_number": "PICS150-01000-Core-1",
+  "revision": "1134608",
+  "language": "en",
+  "doc_id": "sick_PICS150-01000-Core-1_rev1134608",
+  "sha256": "c99274e93541217ee454477ae28b0d0410fa25c6e3d2d70f73917b97b54a8e36",
+  "family": "lidar",
+  "schema_version": "lidar_v1",
+  "prompt_version": "extraction_prompt_v3",
+  "fields": {
+    "part_number": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "scanning_angle": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "angular_resolution": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "scanning_frequency": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "working_range": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "number_of_echoes": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "interface": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "supply_voltage": {
+      "value": "10 ... 30 V DC",
+      "unit": "V",
+      "citation": "Supply voltage: 10 ... 30 V DC",
+      "confidence": "high",
+      "verified": false
+    },
+    "ip_rating": {
+      "value": "IP65",
+      "unit": null,
+      "citation": "Ip: 65",
+      "confidence": "high",
+      "verified": false
+    },
+    "ambient_temperature": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    }
+  }
+}

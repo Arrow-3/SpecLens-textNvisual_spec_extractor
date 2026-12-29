@@ -1,6 +1,7 @@
 """Extract structured fields from an indexed datasheet."""
 from __future__ import annotations
 import json
+import sys  
 from typing import Optional
 from rich.console import Console
 
@@ -51,7 +52,7 @@ Excerpts from the datasheet:
 {context}
 ---
 
-Extract "{display_name}" from the excerpts above. If not present, return null. Return only the JSON object, no explanation."""
+Extract "{display_name}" from the excerpts above. If the field isn't clearly stated in the excerpts, return null. BUT: if a value appears near a label matching this field, extract it even when you're not 100% sure. The verifier will catch mistakes. Return only the JSON object, no explanation."""
 
 
 def _retrieve_chunks(
@@ -60,7 +61,6 @@ def _retrieve_chunks(
     """Retrieve the most relevant chunks for a field's query."""
     retriever = index.as_retriever(similarity_top_k=top_k)
     return retriever.retrieve(field.query)
-
 
 def _format_context(nodes: list[NodeWithScore]) -> str:
     """Concatenate retrieved chunks with clear separators."""
@@ -81,8 +81,18 @@ def extract_field(
     context = _format_context(nodes)
     prompt = EXTRACTION_PROMPT_TEMPLATE.format(
         display_name=field.display_name,
-        context=context,
+        context=context,    
     )
+    import os
+    if os.environ.get("DEBUG_CHUNKS"):
+        out = [f"\n--- field: {field.name} ---"]
+        for i, node in enumerate(nodes[:3]):
+            text = node.node.get_content()[:300].replace("\n", " ")
+            out.append(f"  [{i}] {text}")
+        joined = "\n".join(out)
+        # Write directly bypassing stdout's cp1252 codec
+        sys.stdout.buffer.write((joined + "\n").encode("utf-8", errors="replace"))
+        sys.stdout.buffer.flush()
 
     llm = get_extraction_llm()
     response = llm.complete(prompt)

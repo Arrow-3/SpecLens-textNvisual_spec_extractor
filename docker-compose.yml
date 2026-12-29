@@ -1,0 +1,22 @@
+# docker-compose.yml — SpecLens service
+services:
+  speclens:
+    build: .
+    container_name: speclens
+    environment:
+      # Reach the host's native Ollama from inside the container
+      OLLAMA_BASE_URL: http://host.docker.internal:11434
+    volumes:
+      # Mount data/ so indexes, PDFs, and runs persist on the host
+      - ./data/datasheets:/app/data/datasheets
+      - ./data/indexes:/app/data/indexes
+      - ./data/ground_truth:/app/data/ground_truth
+      - ./data/extractions:/app/data/extractions
+      - ./data/eval:/app/data/eval
+      - ./data/mcp_audit.jsonl:/app/data/mcp_audit.jsonl
+    extra_hosts:
+      # Needed on Linux; harmless on Windows (Docker Desktop provides it natively)
+      - "host.docker.internal:host-gateway"
+    stdin_open: true
+    tty: true
+    restart: unless-stopped

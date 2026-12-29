@@ -1,0 +1,84 @@
+{
+  "run_id": "run_20261220T111238_d3b8",
+  "vendor": "sick",
+  "part_number": "FTMG-ESD08AXX",
+  "revision": "1143755",
+  "language": "en",
+  "doc_id": "sick_FTMG-ESD08AXX_rev1143755",
+  "sha256": "4a2dcdb2ed88b0fcd3279d3ccac93f922c1b67d4c86a2f362d79fd0e9cbd9c0a",
+  "family": "flow",
+  "schema_version": "flow_v1",
+  "prompt_version": "extraction_prompt_v3",
+  "fields": {
+    "part_number": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "medium": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "flow_rate_range": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "accuracy": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "pressure_range": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "medium_temperature": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "supply_voltage": {
+      "value": "10 ... 30 V DC",
+      "unit": "V DC",
+      "citation": "Supply voltage: 10 ... 30 V DC",
+      "confidence": "high",
+      "verified": false
+    },
+    "output_signal": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "process_connection": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "ambient_temperature": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    }
+  }
+}

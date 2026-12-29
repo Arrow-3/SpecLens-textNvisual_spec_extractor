@@ -1,0 +1,308 @@
+{
+  "run_id": "run_20261220T084727_d3b8",
+  "totals": {
+    "correct": 3,
+    "wrong": 9,
+    "missed": 35,
+    "correct_null": 0
+  },
+  "precision": 0.25,
+  "recall": 0.07894736842105263,
+  "per_doc": {
+    "sick_DT80-311111_rev1118113": {
+      "counts": {
+        "correct": 1,
+        "wrong": 1,
+        "missed": 7,
+        "correct_null": 0
+      },
+      "precision": 0.5,
+      "recall": 0.125,
+      "fields": {
+        "part_number": {
+          "predicted": null,
+          "truth": "DT80-311111",
+          "bucket": "missed"
+        },
+        "measuring_range": {
+          "predicted": null,
+          "truth": "50 mm ... 80000 mm",
+          "bucket": "missed"
+        },
+        "accuracy": {
+          "predicted": null,
+          "truth": "± 2 mm",
+          "bucket": "missed"
+        },
+        "measuring_rate": {
+          "predicted": null,
+          "truth": "33 ms ... 68 ms",
+          "bucket": "missed"
+        },
+        "supply_voltage": {
+          "predicted": "10 ... 30 V DC",
+          "truth": "12 V ... 30 V DC",
+          "bucket": "wrong"
+        },
+        "output_type": {
+          "predicted": null,
+          "truth": "IO-Link / push-pull PNP/NPN / analog 4-20 mA or 0-10 V",
+          "bucket": "missed"
+        },
+        "laser_class": {
+          "predicted": null,
+          "truth": "Class 2",
+          "bucket": "missed"
+        },
+        "ip_rating": {
+          "predicted": "IP67",
+          "truth": "IP65 / IP67",
+          "bucket": "correct"
+        },
+        "ambient_temperature": {
+          "predicted": null,
+          "truth": "-10 °C ... +50 °C",
+          "bucket": "missed"
+        }
+      }
+    },
+    "sick_ENM35-0KF0A024A_rev1147114": {
+      "counts": {
+        "correct": 0,
+        "wrong": 4,
+        "missed": 4,
+        "correct_null": 0
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "fields": {
+        "part_number": {
+          "predicted": null,
+          "truth": "ENM35-0KF0A024A",
+          "bucket": "missed"
+        },
+        "encoder_type": {
+          "predicted": null,
+          "truth": "absolute multiturn",
+          "bucket": "missed"
+        },
+        "resolution": {
+          "predicted": "12 bits",
+          "truth": "24 bit per revolution",
+          "bucket": "wrong"
+        },
+        "interface": {
+          "predicted": null,
+          "truth": "HIPERFACE DSL®",
+          "bucket": "missed"
+        },
+        "supply_voltage": {
+          "predicted": "10 ... 30 V DC",
+          "truth": "7 V ... 12 V",
+          "bucket": "wrong"
+        },
+        "max_speed": {
+          "predicted": null,
+          "truth": "≤ 9000 min⁻¹",
+          "bucket": "missed"
+        },
+        "ip_rating": {
+          "predicted": "IP67",
+          "truth": "IP30",
+          "bucket": "wrong"
+        },
+        "operating_temperature": {
+          "predicted": "-40°C to 85°C",
+          "truth": "-40 °C ... +118 °C",
+          "bucket": "wrong"
+        }
+      }
+    },
+    "sick_FTMG-ESD08AXX_rev1143755": {
+      "counts": {
+        "correct": 0,
+        "wrong": 1,
+        "missed": 9,
+        "correct_null": 0
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "fields": {
+        "part_number": {
+          "predicted": null,
+          "truth": "FTMG-ESD08AXX",
+          "bucket": "missed"
+        },
+        "medium": {
+          "predicted": null,
+          "truth": "Compressed air, Argon, nitrogen, carbon dioxide",
+          "bucket": "missed"
+        },
+        "flow_rate_range": {
+          "predicted": null,
+          "truth": "1.5 l/min ... 301.6 l/min",
+          "bucket": "missed"
+        },
+        "accuracy": {
+          "predicted": null,
+          "truth": "± 3 % of measured value + 0.3% of measuring range limit",
+          "bucket": "missed"
+        },
+        "pressure_range": {
+          "predicted": null,
+          "truth": "0 bar ... 16 bar",
+          "bucket": "missed"
+        },
+        "medium_temperature": {
+          "predicted": null,
+          "truth": "-20 °C ... +60 °C",
+          "bucket": "missed"
+        },
+        "supply_voltage": {
+          "predicted": "10 ... 30 V DC",
+          "truth": "Power over Ethernet, IEEE802.3af, Class 0, < 13 W",
+          "bucket": "wrong"
+        },
+        "output_signal": {
+          "predicted": null,
+          "truth": "OPC UA, MQTT, integrated web server, REST API",
+          "bucket": "missed"
+        },
+        "process_connection": {
+          "predicted": null,
+          "truth": "G ¼",
+          "bucket": "missed"
+        },
+        "ambient_temperature": {
+          "predicted": null,
+          "truth": "-20 °C ... +60 °C",
+          "bucket": "missed"
+        }
+      }
+    },
+    "sick_PICS150-01000-Core-1_rev1134608": {
+      "counts": {
+        "correct": 1,
+        "wrong": 2,
+        "missed": 7,
+        "correct_null": 0
+      },
+      "precision": 0.3333333333333333,
+      "recall": 0.125,
+      "fields": {
+        "part_number": {
+          "predicted": null,
+          "truth": "PICS150-01000 Core-1",
+          "bucket": "missed"
+        },
+        "scanning_angle": {
+          "predicted": null,
+          "truth": "276°",
+          "bucket": "missed"
+        },
+        "angular_resolution": {
+          "predicted": null,
+          "truth": "0.25° / 0.33° / 1°",
+          "bucket": "missed"
+        },
+        "scanning_frequency": {
+          "predicted": null,
+          "truth": "15 Hz / 25 Hz",
+          "bucket": "missed"
+        },
+        "working_range": {
+          "predicted": null,
+          "truth": "0.05 m ... 25 m",
+          "bucket": "missed"
+        },
+        "number_of_echoes": {
+          "predicted": null,
+          "truth": "3",
+          "bucket": "missed"
+        },
+        "interface": {
+          "predicted": "RS-485",
+          "truth": "Ethernet, UDP/IP and TCP/IP",
+          "bucket": "wrong"
+        },
+        "supply_voltage": {
+          "predicted": "10 ... 30 V DC",
+          "truth": "9 V DC ... 30 V DC",
+          "bucket": "wrong"
+        },
+        "ip_rating": {
+          "predicted": "IP65",
+          "truth": "IP65 / IP67",
+          "bucket": "correct"
+        },
+        "ambient_temperature": {
+          "predicted": null,
+          "truth": "-33 °C ... +50 °C",
+          "bucket": "missed"
+        }
+      }
+    },
+    "sick_WTM16F-24161120A00_rev1157440": {
+      "counts": {
+        "correct": 1,
+        "wrong": 1,
+        "missed": 8,
+        "correct_null": 0
+      },
+      "precision": 0.5,
+      "recall": 0.1111111111111111,
+      "fields": {
+        "part_number": {
+          "predicted": null,
+          "truth": "WTM16F-24161120A00",
+          "bucket": "missed"
+        },
+        "sensing_mode": {
+          "predicted": null,
+          "truth": "Photoelectric proximity sensor with background suppression, foreground suppression, MultiMode",
+          "bucket": "missed"
+        },
+        "sensing_range": {
+          "predicted": null,
+          "truth": "10 mm ... 1200 mm",
+          "bucket": "missed"
+        },
+        "light_source": {
+          "predicted": null,
+          "truth": "PinPoint Pro LED, visible red light",
+          "bucket": "missed"
+        },
+        "switching_frequency": {
+          "predicted": "1 kHz",
+          "truth": "1000 Hz",
+          "bucket": "wrong"
+        },
+        "supply_voltage": {
+          "predicted": "10 ... 30 V DC",
+          "truth": "10 V DC ... 30 V DC",
+          "bucket": "correct"
+        },
+        "output_type": {
+          "predicted": null,
+          "truth": "Push-pull PNP/NPN, 2 complementary + IO-Link V1.1",
+          "bucket": "missed"
+        },
+        "connection_type": {
+          "predicted": null,
+          "truth": "Male connector M12, 4-pin",
+          "bucket": "missed"
+        },
+        "ip_rating": {
+          "predicted": null,
+          "truth": "IP66 / IP67 / IP69",
+          "bucket": "missed"
+        },
+        "ambient_temperature": {
+          "predicted": null,
+          "truth": "-40 °C ... +60 °C",
+          "bucket": "missed"
+        }
+      }
+    }
+  }
+}

@@ -11,6 +11,16 @@ class VerificationResult:
     reason: str
     match_score: float  # 0.0 (no overlap) to 1.0 (exact)
 
+import unicodedata
+def normalise(s: str) -> str:
+    s = unicodedata.normalize("NFKC", s)
+    s = s.replace("\u2026", "...")   # ellipsis
+    s = s.replace("\u00A0", " ")     # non-breaking space
+    s = s.replace("\u2212", "-")     # unicode minus
+    s = s.replace("\u2013", "-")     # en-dash
+    s = s.replace("\u2014", "-")     # em-dash
+    s = " ".join(s.split())          # collapse whitespace
+    return s.lower()
 
 def _normalize(text: str) -> str:
     """Collapse whitespace and lowercase for fuzzy comparison."""

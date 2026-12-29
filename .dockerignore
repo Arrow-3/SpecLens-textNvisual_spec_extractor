@@ -1,0 +1,24 @@
+# .dockerignore
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.git/
+.github/
+.vscode/
+.cursor/
+
+# Data stays on host via volume mounts — do not copy into image
+data/
+debug_chunks.txt
+*.log
+*.jsonl
+
+# Python build artefacts
+build/
+dist/
+*.egg-info/

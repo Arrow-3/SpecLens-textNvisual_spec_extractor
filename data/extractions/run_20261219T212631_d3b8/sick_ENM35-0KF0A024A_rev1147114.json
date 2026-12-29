@@ -1,0 +1,70 @@
+{
+  "run_id": "run_20261219T212631_d3b8",
+  "vendor": "sick",
+  "part_number": "ENM35-0KF0A024A",
+  "revision": "1147114",
+  "language": "en",
+  "doc_id": "sick_ENM35-0KF0A024A_rev1147114",
+  "sha256": "c00a0b2fd05f96f5f9b056ef8f5db599ea06ad24e51d040e16518720f2f603e0",
+  "family": "encoder",
+  "schema_version": "encoder_v1",
+  "prompt_version": "extraction_prompt_v3",
+  "fields": {
+    "part_number": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "encoder_type": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "resolution": {
+      "value": "12 bits",
+      "unit": "bits",
+      "citation": "Resolution: 12 bits",
+      "confidence": "high",
+      "verified": false
+    },
+    "interface": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "supply_voltage": {
+      "value": "10 ... 30 V DC",
+      "unit": "V DC",
+      "citation": "Supply voltage: 10 ... 30 V DC",
+      "confidence": "high",
+      "verified": false
+    },
+    "max_speed": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "ip_rating": {
+      "value": "IP67",
+      "unit": null,
+      "citation": "IP67",
+      "confidence": "high",
+      "verified": false
+    },
+    "operating_temperature": {
+      "value": "-40°C to 85°C",
+      "unit": "°C",
+      "citation": "Operating temperature range: -40°C to 85°C",
+      "confidence": "high",
+      "verified": false
+    }
+  }
+}

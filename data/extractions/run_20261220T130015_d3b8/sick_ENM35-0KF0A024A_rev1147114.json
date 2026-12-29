@@ -1,0 +1,70 @@
+{
+  "run_id": "run_20261220T130015_d3b8",
+  "vendor": "sick",
+  "part_number": "ENM35-0KF0A024A",
+  "revision": "1147114",
+  "language": "en",
+  "doc_id": "sick_ENM35-0KF0A024A_rev1147114",
+  "sha256": "c00a0b2fd05f96f5f9b056ef8f5db599ea06ad24e51d040e16518720f2f603e0",
+  "family": "encoder",
+  "schema_version": "encoder_v1",
+  "prompt_version": "extraction_prompt_v3",
+  "fields": {
+    "part_number": {
+      "value": "ENM35-0KF0A024A",
+      "unit": null,
+      "citation": "Type\npart no.\nENM35-0KF0A024A",
+      "confidence": "high",
+      "verified": true
+    },
+    "encoder_type": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "resolution": {
+      "value": "24 bit",
+      "unit": "bit",
+      "citation": "Resolution per revolution",
+      "confidence": "high",
+      "verified": true
+    },
+    "interface": {
+      "value": "HIPERFACE DSL",
+      "unit": null,
+      "citation": "Communication interface",
+      "confidence": "high",
+      "verified": true
+    },
+    "supply_voltage": {
+      "value": "7 V ... 12 V",
+      "unit": "V",
+      "citation": "Supply voltage",
+      "confidence": "high",
+      "verified": true
+    },
+    "max_speed": {
+      "value": "9,000",
+      "unit": "min⁻¹",
+      "citation": "Operating speed ≤ 9,000 min⁻¹",
+      "confidence": "high",
+      "verified": true
+    },
+    "ip_rating": {
+      "value": "IP30",
+      "unit": null,
+      "citation": "Enclosure rating IP30, with mating connector inserted (IEC 60529-1)",
+      "confidence": "high",
+      "verified": true
+    },
+    "operating_temperature": {
+      "value": "-40 °C ... +118 °C",
+      "unit": "°C",
+      "citation": "Operating temperature range –40 °C ... +118 °C ",
+      "confidence": "high",
+      "verified": true
+    }
+  }
+}

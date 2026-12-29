@@ -1,0 +1,84 @@
+{
+  "run_id": "run_20261220T084727_d3b8",
+  "vendor": "sick",
+  "part_number": "WTM16F-24161120A00",
+  "revision": "1157440",
+  "language": "en",
+  "doc_id": "sick_WTM16F-24161120A00_rev1157440",
+  "sha256": "3981bf2320b89d1553660932135f92215ebb6fd61ab5be47f98953c6565427ac",
+  "family": "photoelectric",
+  "schema_version": "photoelectric_v1",
+  "prompt_version": "extraction_prompt_v3",
+  "fields": {
+    "part_number": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "sensing_mode": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "sensing_range": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "light_source": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "switching_frequency": {
+      "value": "1 kHz",
+      "unit": "kHz",
+      "citation": "Switching frequency: 1 kHz",
+      "confidence": "high",
+      "verified": false
+    },
+    "supply_voltage": {
+      "value": "10 ... 30 V DC",
+      "unit": "V DC",
+      "citation": "Supply voltage: 10 ... 30 V DC",
+      "confidence": "high",
+      "verified": false
+    },
+    "output_type": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "connection_type": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "ip_rating": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "ambient_temperature": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    }
+  }
+}

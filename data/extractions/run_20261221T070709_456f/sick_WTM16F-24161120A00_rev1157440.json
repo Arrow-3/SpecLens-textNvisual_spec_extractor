@@ -1,0 +1,84 @@
+{
+  "run_id": "run_20261221T070709_456f",
+  "vendor": "sick",
+  "part_number": "WTM16F-24161120A00",
+  "revision": "1157440",
+  "language": "en",
+  "doc_id": "sick_WTM16F-24161120A00_rev1157440",
+  "sha256": "3981bf2320b89d1553660932135f92215ebb6fd61ab5be47f98953c6565427ac",
+  "family": "photoelectric",
+  "schema_version": "photoelectric_v1",
+  "prompt_version": "extraction_prompt_v3",
+  "fields": {
+    "part_number": {
+      "value": "WTM16F-24161120A00",
+      "unit": null,
+      "citation": "Type part no. WTM16F-24161120A00",
+      "confidence": "high",
+      "verified": true
+    },
+    "sensing_mode": {
+      "value": "MultiMode",
+      "unit": null,
+      "citation": "Functional principle detail\nBackground suppression, Foreground suppression, MultiMode, distance value",
+      "confidence": "high",
+      "verified": true
+    },
+    "sensing_range": {
+      "value": "10 mm (mode 1, 3, 4, 5)",
+      "unit": "mm",
+      "citation": "Sensing range min. 10 mm (mode 1, 3, 4, 5)",
+      "confidence": "high",
+      "verified": true
+    },
+    "light_source": {
+      "value": "PinPoint Pro LED",
+      "unit": null,
+      "citation": "Emitted beam\nLight source\nPinPoint Pro LED",
+      "confidence": "high",
+      "verified": true
+    },
+    "switching_frequency": {
+      "value": "1,000 Hz",
+      "unit": "Hz",
+      "citation": "Switching frequency 1,000 Hz (mode 1, 2, 3) 3)",
+      "confidence": "high",
+      "verified": true
+    },
+    "supply_voltage": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "output_type": {
+      "value": "Push-pull: PNP/NPN",
+      "unit": null,
+      "citation": "Type",
+      "confidence": "high",
+      "verified": true
+    },
+    "connection_type": {
+      "value": "M12 male connector, 4-pin",
+      "unit": null,
+      "citation": "CONNECTION TYPE M12 MALE CONNECTOR, 4-PIN",
+      "confidence": "high",
+      "verified": true
+    },
+    "ip_rating": {
+      "value": "IP69",
+      "unit": null,
+      "citation": "IP69 (EN 60529)",
+      "confidence": "high",
+      "verified": true
+    },
+    "ambient_temperature": {
+      "value": "-40 °C ... +60 °C",
+      "unit": "°C",
+      "citation": "Ambient operating temperature –40 °C ... +60 °C",
+      "confidence": "high",
+      "verified": true
+    }
+  }
+}

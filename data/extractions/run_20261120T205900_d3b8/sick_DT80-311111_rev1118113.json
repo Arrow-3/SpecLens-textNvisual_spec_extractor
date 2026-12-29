@@ -1,0 +1,77 @@
+{
+  "run_id": "run_20261120T205900_d3b8",
+  "vendor": "sick",
+  "part_number": "DT80-311111",
+  "revision": "1118113",
+  "language": "en",
+  "doc_id": "sick_DT80-311111_rev1118113",
+  "sha256": "6a75a3c82ca2455122d7d7cb8b7a350f52f68f905ea332eb6139f50156057b26",
+  "family": "time_of_flight",
+  "schema_version": "time_of_flight_v1",
+  "prompt_version": "extraction_prompt_v3",
+  "fields": {
+    "part_number": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "measuring_range": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "accuracy": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "measuring_rate": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "supply_voltage": {
+      "value": "10 ... 30 V DC",
+      "unit": "V DC",
+      "citation": "Supply voltage: 10 ... 30 V DC",
+      "confidence": "high",
+      "verified": false
+    },
+    "output_type": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "laser_class": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "ip_rating": {
+      "value": "IP67",
+      "unit": null,
+      "citation": "IP67",
+      "confidence": "high",
+      "verified": false
+    },
+    "ambient_temperature": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    }
+  }
+}

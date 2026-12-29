@@ -1,0 +1,77 @@
+{
+  "run_id": "run_20261224T201300_456f",
+  "vendor": "sick",
+  "part_number": "DT80-311111",
+  "revision": "1118113",
+  "language": "en",
+  "doc_id": "sick_DT80-311111_rev1118113",
+  "sha256": "6a75a3c82ca2455122d7d7cb8b7a350f52f68f905ea332eb6139f50156057b26",
+  "family": "time_of_flight",
+  "schema_version": "time_of_flight_v1",
+  "prompt_version": "extraction_prompt_v3",
+  "fields": {
+    "part_number": {
+      "value": "DT80-311111",
+      "unit": null,
+      "citation": "DT80-311111 | Dx80",
+      "confidence": "high",
+      "verified": true
+    },
+    "measuring_range": {
+      "value": "50 mm ... 80,000 mm",
+      "unit": "mm",
+      "citation": "Measuring range 50 mm ... 80,000 mm, 90% remission factor 1)",
+      "confidence": "high",
+      "verified": true
+    },
+    "accuracy": {
+      "value": "0.2 mm",
+      "unit": "mm",
+      "citation": "≥ 0.2 mm 3) 4) 5)",
+      "confidence": "high",
+      "verified": true
+    },
+    "measuring_rate": {
+      "value": "33 ms ... 68 ms",
+      "unit": "ms",
+      "citation": "Response time",
+      "confidence": "high",
+      "verified": true
+    },
+    "supply_voltage": {
+      "value": "12 V ... 30 V",
+      "unit": "V",
+      "citation": "Limit values, reverse-polarity protected. Short circuit-protected mains operation: max. 5 A at 30 V DC.",
+      "confidence": "high",
+      "verified": true
+    },
+    "output_type": {
+      "value": "Current output / voltage output",
+      "unit": null,
+      "citation": "Type: Current output / voltage output",
+      "confidence": "high",
+      "verified": true
+    },
+    "laser_class": {
+      "value": "2",
+      "unit": null,
+      "citation": "Laser class 2 10)",
+      "confidence": "high",
+      "verified": true
+    },
+    "ip_rating": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "ambient_temperature": {
+      "value": "-10 °C ... +50 °C",
+      "unit": "°C",
+      "citation": "–10 °C ... +50 °C, Uv ≤ 30 V",
+      "confidence": "high",
+      "verified": true
+    }
+  }
+}

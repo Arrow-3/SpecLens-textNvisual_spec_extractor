@@ -1,0 +1,84 @@
+{
+  "run_id": "run_20261221T070709_456f",
+  "vendor": "sick",
+  "part_number": "FTMG-ESD08AXX",
+  "revision": "1143755",
+  "language": "en",
+  "doc_id": "sick_FTMG-ESD08AXX_rev1143755",
+  "sha256": "4a2dcdb2ed88b0fcd3279d3ccac93f922c1b67d4c86a2f362d79fd0e9cbd9c0a",
+  "family": "flow",
+  "schema_version": "flow_v1",
+  "prompt_version": "extraction_prompt_v3",
+  "fields": {
+    "part_number": {
+      "value": "FTMG-ESD08AXX",
+      "unit": null,
+      "citation": "Type part no. FTMG-ESD08AXX",
+      "confidence": "high",
+      "verified": true
+    },
+    "medium": {
+      "value": "Compressed air (air quality ISO 8573-1:2010 [3:4:4]), Argon, nitrogen, carbon dioxide",
+      "unit": null,
+      "citation": "Medium",
+      "confidence": "high",
+      "verified": true
+    },
+    "flow_rate_range": {
+      "value": "1.5 l/min ... 301.6 l/min",
+      "unit": "l/min",
+      "citation": "Measuring range\nStandard\n1.5 l/min ... 301.6 l/min ",
+      "confidence": "high",
+      "verified": true
+    },
+    "accuracy": {
+      "value": "± 3 % of the measured value + 0.3% of the measuring range limit value (extended measuring range)",
+      "unit": "%",
+      "citation": "Measurement accuracy\nStandard\n± 3 % of the measured value + 0.3% of the measuring range limit value (extended measuring range)",
+      "confidence": "high",
+      "verified": true
+    },
+    "pressure_range": {
+      "value": "0 bar ... 16 bar",
+      "unit": "bar",
+      "citation": "Process pressure",
+      "confidence": "high",
+      "verified": true
+    },
+    "medium_temperature": {
+      "value": "22 ± 3 °C",
+      "unit": "°C",
+      "citation": "medium temperature 22 ± 3 °C",
+      "confidence": "high",
+      "verified": true
+    },
+    "supply_voltage": {
+      "value": null,
+      "unit": null,
+      "citation": null,
+      "confidence": "low",
+      "verified": true
+    },
+    "output_signal": {
+      "value": "OPC UA, MQTT, integrated web server, REST API",
+      "unit": null,
+      "citation": "Output signal",
+      "confidence": "high",
+      "verified": true
+    },
+    "process_connection": {
+      "value": "G ¼ (according to DIN ISO 228-1)",
+      "unit": null,
+      "citation": "Process connection",
+      "confidence": "high",
+      "verified": true
+    },
+    "ambient_temperature": {
+      "value": "–20 °C ... +60 °C",
+      "unit": "°C",
+      "citation": "Ambient operating temperature –20 °C ... +60 °C 1)",
+      "confidence": "high",
+      "verified": true
+    }
+  }
+}

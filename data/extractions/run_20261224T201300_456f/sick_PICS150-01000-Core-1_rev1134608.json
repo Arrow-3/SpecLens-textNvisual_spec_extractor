@@ -1,0 +1,84 @@
+{
+  "run_id": "run_20261224T201300_456f",
+  "vendor": "sick",
+  "part_number": "PICS150-01000-Core-1",
+  "revision": "1134608",
+  "language": "en",
+  "doc_id": "sick_PICS150-01000-Core-1_rev1134608",
+  "sha256": "c99274e93541217ee454477ae28b0d0410fa25c6e3d2d70f73917b97b54a8e36",
+  "family": "lidar",
+  "schema_version": "lidar_v1",
+  "prompt_version": "extraction_prompt_v3",
+  "fields": {
+    "part_number": {
+      "value": "PICS150-01000",
+      "unit": null,
+      "citation": "Type part no. PICS150-01000 Core-1",
+      "confidence": "high",
+      "verified": true
+    },
+    "scanning_angle": {
+      "value": "276°",
+      "unit": "°",
+      "citation": "Aperture angle: Horizontal 276°",
+      "confidence": "low",
+      "verified": false
+    },
+    "angular_resolution": {
+      "value": "0.25°",
+      "unit": "°",
+      "citation": "Horizontal 0.25°",
+      "confidence": "high",
+      "verified": true
+    },
+    "scanning_frequency": {
+      "value": "15 Hz",
+      "unit": "Hz",
+      "citation": "15 Hz & 0.33°",
+      "confidence": "high",
+      "verified": true
+    },
+    "working_range": {
+      "value": "0.05 m ... 25 m",
+      "unit": "m",
+      "citation": "Working range 0.05 m ... 25 m",
+      "confidence": "high",
+      "verified": true
+    },
+    "number_of_echoes": {
+      "value": "3",
+      "unit": null,
+      "citation": "Amount of evaluated echoes 3",
+      "confidence": "high",
+      "verified": true
+    },
+    "interface": {
+      "value": "Ethernet, UDP/IP Singlecast (Compact, MSGPACK), UDP/IP Multicast (Compact, MSGPACK), TCP/IP (LMD-scandata)",
+      "unit": null,
+      "citation": "INTERFACES",
+      "confidence": "high",
+      "verified": true
+    },
+    "supply_voltage": {
+      "value": "9 V DC ... 30 V DC",
+      "unit": "V DC",
+      "citation": "Supply voltage 9 V DC ... 30 V DC",
+      "confidence": "high",
+      "verified": true
+    },
+    "ip_rating": {
+      "value": "IP65",
+      "unit": null,
+      "citation": "Enclosure rating: IP65 (IEC 60529:1989+AMD1:1999+AMD2:2013) ",
+      "confidence": "high",
+      "verified": true
+    },
+    "ambient_temperature": {
+      "value": "-33 °C ... +50 °C",
+      "unit": "°C",
+      "citation": "Ambient operating temperature –33 °C ... +50 °C",
+      "confidence": "high",
+      "verified": true
+    }
+  }
+}

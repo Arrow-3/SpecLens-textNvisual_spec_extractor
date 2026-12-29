@@ -74,14 +74,14 @@ def _extract_first_pages(pdf_path: Path, n_pages: int = 2) -> str:
 def classify_family(
     index: VectorStoreIndex,
     pdf_path: Path,
-    top_k: int = 3,
+    top_k: int = 5,
 ) -> FamilySpec:
     """Classify a datasheet by combining page-1 text with retrieval."""
     families = load_non_generic_families()
     family_names = " | ".join(f.family for f in families)
 
     # Page 1 is where SICK declares the product family in the header.
-    page1_text = _extract_first_pages(pdf_path, n_pages=2)
+    page1_text = _extract_first_pages(pdf_path, n_pages=3)
 
     # Also retrieve a couple of characteristic chunks for supporting context.
     query = "measurement principle features product type"
