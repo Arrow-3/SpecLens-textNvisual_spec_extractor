@@ -164,8 +164,8 @@ The server exposes five tools: `list_datasheets` returns every PDF the agent can
 >
 > **Claude:** *(calls `compare_field_across_datasheets`)*
 > The ENM35 encoder operates from −40 °C to +118 °C, while the DT80 time-of-flight sensor operates from −10 °C to +50 °C. The ENM35 handles a much wider temperature range, which makes sense since it's a motor feedback system designed for installation near hot motors. Both values are verified against their datasheet citations.
->
-> ## 🎥 Demo
+
+## 🎥 Demo
 
 **[View the Demo Video (`demo.mp4`)](Claude_MCP_Tool_Calling.mp4)** *(Click to open on GitHub or download)*
 
