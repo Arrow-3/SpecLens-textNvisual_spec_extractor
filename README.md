@@ -170,8 +170,6 @@ The server exposes five tools: `list_datasheets` returns every PDF the agent can
 **[View the Demo Video (`demo.mp4`)](Claude_MCP_Tool_Calling.mp4)** *(Click to open on GitHub or download)*
 
 This short clip demonstrates: a walkthrough of the MCP integration in action.
-* **Feature 1:** Brief description of what is shown.
-* **Feature 2:** Brief description of the end result.
 
 
 <!-- Insert screenshot: docs/mcp_demo.png — Claude Desktop screenshot of the above conversation, showing the tool-call dialog with "Allow" button, the response with the citation chips, and the sidebar showing speclens as an active extension. -->
