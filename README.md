@@ -299,6 +299,31 @@ Classification accuracy across the corpus: 5/5.
 
 ---
 
+## Design decisions in evaluation
+
+Two choices in the evaluator trade strictness for domain fit. Both are pinned
+by unit tests so they can't change silently.
+
+### Comma as decimal separator
+
+`numbers()` in `scripts/phase5_evaluate.py` treats `,` as a decimal separator
+rather than a thousands separator, matching German industrial datasheet
+conventions (`9,5 mm` → `9.5`). US-style thousands-comma stripping (`9,000`
+→ `9000`) is handled separately in `matches()` via `_strip_number_commas`,
+so both notations match correctly end-to-end.
+
+### Lenient subset matching on multi-value fields
+
+For comma-separated truth values (gas compatibility, protocol support, etc.),
+`matches()` accepts a prediction whose tokens are a subset of the truth's
+tokens. A prediction of "compressed air, argon" counts as a match for a
+4-gas truth. This favours recall on long enumerations where extracting the
+most prominent items is still useful. The alternative — requiring full
+coverage — may be the right choice once generalisation testing on unseen
+datasheets shows whether lenient matching masks real misses.
+
+---
+
 ## Benchmarks
 
 Measured on an RTX 4050 (6 GB) / Ryzen 7 / 16 GB RAM.
@@ -330,7 +355,7 @@ Honest caveats, because every pipeline has them.
 - **Single-tenant, single-process.** No concurrency, no queue, no auth. Production deployment would front the API with a worker pool and a job queue.
 
 ---
-
+<!--
 ## Roadmap
 
 - **Critic loop.** Second LLM pass that reviews unverified extractions against the source and emits feedback for a bounded retry.
@@ -338,7 +363,8 @@ Honest caveats, because every pipeline has them.
 - **Confidence calibration.** Learn a per-field reliability prior from the eval history.
 - **Web UI.** React frontend with side-by-side citation viewer, per-field confidence, and editable verification. The API already shapes its output for this.
 
----
+--- 
+-->
 
 ## References
 
