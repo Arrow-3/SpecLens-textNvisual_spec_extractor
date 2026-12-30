@@ -327,7 +327,7 @@ datasheets shows whether lenient matching masks real misses.
 
 ## Benchmarks
 
-Measured on an RTX 4050 (6 GB) / Ryzen 7 / 16 GB RAM.
+Measured on an RTX 4050 (6 GB) / Core(TM) i5-14500HX / 16 GB RAM.
 
 | Operation | Duration |
 |---|---|
