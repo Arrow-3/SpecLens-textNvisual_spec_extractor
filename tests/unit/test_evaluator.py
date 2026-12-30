@@ -9,14 +9,11 @@ from __future__ import annotations
 
 #import sys
 #from pathlib import Path
-
 import pytest
 
 # evaluate.py lives in scripts/, not src/, so we need to add it to path
 #sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
-
 from evaluate import is_empty, matches, norm, numbers
-
 
 # ---------- normalization ----------
 

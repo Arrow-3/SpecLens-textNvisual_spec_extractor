@@ -1,6 +1,6 @@
 """Load family YAML specs into typed Python objects."""
 from __future__ import annotations
-from pathlib import Path
+
 import yaml
 from pydantic import BaseModel
 
@@ -22,7 +22,7 @@ def load_family(name: str) -> FamilySpec:
     path = FAMILIES_DIR / f"{name}.yaml"
     if not path.exists():
         raise FileNotFoundError(f"family spec not found: {path}")
-    with open(path, "r", encoding="utf-8") as f:
+    with open(path, encoding="utf-8") as f:
         data = yaml.safe_load(f)
     return FamilySpec(**data)
 

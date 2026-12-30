@@ -1,8 +1,8 @@
 """Phase 2b/2c: family-aware extraction over all datasheets, with versioned storage."""
 from __future__ import annotations
+
 import sys
 from pathlib import Path
-
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
@@ -10,12 +10,12 @@ from rich.console import Console
 from rich.table import Table
 
 from datasheet_agent import config
-from datasheet_agent.ingest import build_index_from_pdf, load_index
 from datasheet_agent.classifier import classify_family
-from datasheet_agent.extractor import extract_field
-from datasheet_agent.verifier import verify_citation
-from datasheet_agent.storage import make_run, save_extraction, PROMPT_VERSION, SCHEMA_VERSION
 from datasheet_agent.critic import extract_with_critic
+from datasheet_agent.extractor import extract_field
+from datasheet_agent.ingest import build_index_from_pdf, load_index
+from datasheet_agent.storage import PROMPT_VERSION, SCHEMA_VERSION, make_run, save_extraction
+from datasheet_agent.verifier import verify_citation
 
 console = Console()
 

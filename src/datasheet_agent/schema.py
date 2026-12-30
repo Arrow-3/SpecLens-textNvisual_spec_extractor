@@ -1,20 +1,20 @@
 """Pydantic models for structured field extraction."""
-from typing import Optional
+
 from pydantic import BaseModel, Field
 
 
 class FieldExtraction(BaseModel):
     """A single extracted field with its provenance."""
 
-    value: Optional[str] = Field(
+    value: str | None = Field(
         default=None,
         description="The extracted value, as a string. Null if not found.",
     )
-    unit: Optional[str] = Field(
+    unit: str | None = Field(
         default=None,
         description="The unit of measurement. Null if unitless.",
     )
-    citation_text: Optional[str] = Field(
+    citation_text: str | None = Field(
         default=None,
         description="Verbatim quote from the datasheet containing this value.",
     )
@@ -22,7 +22,7 @@ class FieldExtraction(BaseModel):
         default="medium",
         description="One of: 'high', 'medium', 'low'.",
     )
-    notes: Optional[str] = Field(default=None)
+    notes: str | None = Field(default=None)
 
 
 class FieldSpec(BaseModel):

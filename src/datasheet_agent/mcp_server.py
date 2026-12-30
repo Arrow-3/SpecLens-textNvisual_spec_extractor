@@ -1,8 +1,11 @@
 """MCP server exposing SpecLens as tools for Claude Desktop and other MCP clients."""
 from __future__ import annotations
 
+import functools
+import json
+import time
+from datetime import UTC, datetime
 from pathlib import Path
-from typing import Optional
 
 from mcp.server.fastmcp import FastMCP
 
@@ -13,10 +16,6 @@ from datasheet_agent.families import FieldSpec
 from datasheet_agent.ingest import build_index_from_pdf, load_index
 from datasheet_agent.storage import parse_doc_identity
 from datasheet_agent.verifier import verify_citation
-import functools
-import json
-import time
-from datetime import datetime, timezone
 
 AUDIT_LOG_PATH = Path("data/mcp_audit.jsonl")
 
@@ -31,7 +30,7 @@ def _log_call(
     """Append one audit record to the MCP audit log."""
     AUDIT_LOG_PATH.parent.mkdir(parents=True, exist_ok=True)
     record = {
-        "ts": datetime.now(timezone.utc).isoformat(),
+        "ts": datetime.now(UTC).isoformat(),
         "tool": tool_name,
         "args": args,
         "result": result if error is None else None,
@@ -132,8 +131,8 @@ def classify_datasheet(doc_id: str) -> dict:
 def extract_field_from_datasheet(
     doc_id: str,
     field_description: str,
-    search_terms: Optional[list[str]] = None,
-    unit: Optional[str] = None,
+    search_terms: list[str] | None = None,
+    unit: str | None = None,
 ) -> dict:
     """Extract one specific field from a datasheet.
     
@@ -243,7 +242,7 @@ def extract_all_fields(doc_id: str) -> dict:
 def compare_field_across_datasheets(
     doc_ids: list[str],
     field_description: str,
-    search_terms: Optional[list[str]] = None,
+    search_terms: list[str] | None = None,
 ) -> list[dict]:
     """Extract the same field from multiple datasheets for side-by-side comparison.
 

@@ -1,7 +1,9 @@
 """Verify that citations actually appear in the retrieved source chunks."""
 import re
 from dataclasses import dataclass
+
 from llama_index.core.schema import NodeWithScore
+
 from datasheet_agent.schema import FieldExtraction
 
 
@@ -12,6 +14,8 @@ class VerificationResult:
     match_score: float  # 0.0 (no overlap) to 1.0 (exact)
 
 import unicodedata
+
+
 def normalise(s: str) -> str:
     s = unicodedata.normalize("NFKC", s)
     s = s.replace("\u2026", "...")   # ellipsis

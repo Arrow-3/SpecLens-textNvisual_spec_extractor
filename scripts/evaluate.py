@@ -1,5 +1,6 @@
 """Phase 5: score an extraction run against hand-verified ground truth."""
 from __future__ import annotations
+
 import csv
 import json
 import re
@@ -35,7 +36,6 @@ def numbers(s) -> set[str]:
 def is_empty(v) -> bool:
     return v is None or norm(v) in ("", "null", "none", "n/a", "-", "—")
 
-import re
 
 def _strip_number_commas(s: str) -> str:
     """80,000 → 80000, 1,000 → 1000."""
@@ -61,9 +61,8 @@ def matches(pred, truth) -> bool:
 
     # 2. Comma-separated multi-value: each truth item must appear in prediction
     truth_items = [v.strip() for v in t_raw.split(",") if v.strip()]
-    if len(truth_items) >= 2:
-        if all(norm(v) in p for v in truth_items):
-            return True
+    if len(truth_items) >= 2 and all(norm(v) in p for v in truth_items):
+        return True
 
     # 3. After stripping parenthesised qualifiers in both
     p_noq = norm(_strip_parenthesised(p_raw))

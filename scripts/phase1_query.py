@@ -1,6 +1,7 @@
 """Phase 1 smoke test: index one PDF, ask it three questions."""
 import sys
 from pathlib import Path
+
 from rich.console import Console
 from rich.panel import Panel
 

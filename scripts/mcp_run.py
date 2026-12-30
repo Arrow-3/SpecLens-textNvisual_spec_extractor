@@ -1,5 +1,6 @@
 """Launcher for the SpecLens MCP server (stdio transport for Claude Desktop)."""
 from __future__ import annotations
+
 import sys
 from pathlib import Path
 

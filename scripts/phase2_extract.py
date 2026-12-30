@@ -1,5 +1,6 @@
 """Phase 2: extract structured fields from an indexed SICK datasheet."""
 from __future__ import annotations
+
 import sys
 from pathlib import Path
 
@@ -9,10 +10,10 @@ from rich.console import Console
 from rich.table import Table
 
 from datasheet_agent import config
-from datasheet_agent.ingest import build_index_from_pdf, load_index
 from datasheet_agent.extractor import extract_field
-from datasheet_agent.verifier import verify_citation
+from datasheet_agent.ingest import build_index_from_pdf, load_index
 from datasheet_agent.schema import SICK_PHOTOELECTRIC_FIELDS
+from datasheet_agent.verifier import verify_citation
 
 console = Console()
 

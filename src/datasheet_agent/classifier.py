@@ -1,13 +1,14 @@
 """LLM-based family classifier using the first-page header of a datasheet."""
 from __future__ import annotations
+
 import json
 from pathlib import Path
+
 import pymupdf
+from llama_index.core import VectorStoreIndex
 from rich.console import Console
 
-from llama_index.core import VectorStoreIndex
-
-from datasheet_agent.families import FamilySpec, load_non_generic_families, load_family
+from datasheet_agent.families import FamilySpec, load_family, load_non_generic_families
 from datasheet_agent.llm import get_extraction_llm
 
 console = Console()

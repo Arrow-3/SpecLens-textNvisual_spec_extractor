@@ -4,7 +4,6 @@ from __future__ import annotations
 import sys
 from dataclasses import dataclass
 from pathlib import Path
-from typing import List
 
 import pytest
 
@@ -30,7 +29,7 @@ class FakeNodeWithScore:
     score: float = 1.0
 
 
-def make_nodes(*texts: str) -> List[FakeNodeWithScore]:
+def make_nodes(*texts: str) -> list[FakeNodeWithScore]:
     """Build a list of FakeNodeWithScore from plain strings — one per chunk."""
     return [FakeNodeWithScore(FakeNode(t)) for t in texts]
 

@@ -1,14 +1,13 @@
 """Extract structured fields from an indexed datasheet."""
 from __future__ import annotations
+
 import json
-import sys  
-from typing import Optional
-from rich.console import Console
+import sys
 
 from llama_index.core import VectorStoreIndex
 from llama_index.core.schema import NodeWithScore
+from rich.console import Console
 
-from datasheet_agent import config
 from datasheet_agent.llm import get_extraction_llm
 from datasheet_agent.schema import FieldExtraction, FieldSpec
 

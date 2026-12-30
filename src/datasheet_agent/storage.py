@@ -1,7 +1,9 @@
 """Stable IDs, run IDs, and versioned output storage."""
 from __future__ import annotations
-import hashlib, json, re
-from datetime import datetime, timezone
+
+import hashlib
+import json
+from datetime import UTC, datetime
 from pathlib import Path
 
 DATA_DIR = Path("data")
@@ -39,7 +41,7 @@ def parse_doc_identity(pdf_path: Path) -> dict:
 def make_run(config: dict) -> tuple[str, Path]:
     """Create a run ID from timestamp + config hash, write the manifest."""
     config_hash = hashlib.sha256(json.dumps(config, sort_keys=True).encode()).hexdigest()[:4]
-    ts = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S")
+    ts = datetime.now(UTC).strftime("%Y%m%dT%H%M%S")
     run_id = f"run_{ts}_{config_hash}"
     run_dir = EXTRACTIONS_DIR / run_id
     run_dir.mkdir(parents=True, exist_ok=False)          # never overwrite
